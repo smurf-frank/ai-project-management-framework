@@ -104,9 +104,9 @@ Perfect for:
 
 ## 📖 Learn More
 
-- Read [why_bible.md](why_bible.md) to understand the terminology
-- See [walkthrough.md](walkthrough.md) for detailed usage instructions
 - Check [start_here.md](start_here.md) for project context
+- See [walkthrough.md](walkthrough.md) for detailed usage instructions
+- Read [why_bible.md](why_bible.md) to understand the terminology
 
 ## 🤝 Contributing
 
